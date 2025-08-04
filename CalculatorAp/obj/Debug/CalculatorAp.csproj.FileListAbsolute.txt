@@ -1,0 +1,11 @@
+C:\Users\dv810\source\repos\CalculatorAp\CalculatorAp\bin\Debug\CalculatorAp.exe.config
+C:\Users\dv810\source\repos\CalculatorAp\CalculatorAp\bin\Debug\CalculatorAp.exe
+C:\Users\dv810\source\repos\CalculatorAp\CalculatorAp\bin\Debug\CalculatorAp.pdb
+C:\Users\dv810\source\repos\CalculatorAp\CalculatorAp\obj\Debug\CalculatorAp.csproj.AssemblyReference.cache
+C:\Users\dv810\source\repos\CalculatorAp\CalculatorAp\obj\Debug\CalculatorAp.Form1.resources
+C:\Users\dv810\source\repos\CalculatorAp\CalculatorAp\obj\Debug\CalculatorAp.Properties.Resources.resources
+C:\Users\dv810\source\repos\CalculatorAp\CalculatorAp\obj\Debug\CalculatorAp.csproj.GenerateResource.cache
+C:\Users\dv810\source\repos\CalculatorAp\CalculatorAp\obj\Debug\CalculatorAp.csproj.CoreCompileInputs.cache
+C:\Users\dv810\source\repos\CalculatorAp\CalculatorAp\obj\Debug\CalculatorAp.exe
+C:\Users\dv810\source\repos\CalculatorAp\CalculatorAp\obj\Debug\CalculatorAp.pdb
+C:\Users\dv810\source\repos\CalculatorAp\CalculatorAp\obj\Debug\CalculatorAp.exe.config
